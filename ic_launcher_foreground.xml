@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Prise USB-C vue de face : contour -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M46,28 h16 a7,7 0 0 1 0,14 h-16 a7,7 0 0 1 0,-14 z" />
+    <!-- Languette centrale de la prise -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,34 h16 v2 h-16 z" />
+    <!-- Corps de la prise -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,42 h24 v12 a3,3 0 0 1 -3,3 h-18 a3,3 0 0 1 -3,-3 z" />
+    <!-- Câble -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M54,57 V84" />
+    <!-- Éclair : charge -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M40,60 L31,71 h6 l-3,9 l11,-12 h-6 z" />
+    <!-- Flèches : données -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,63 h10 v-2.5 l5,4.5 l-5,4.5 v-2.5 h-10 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,74 h-10 v-2.5 l-5,4.5 l5,4.5 v-2.5 h10 z" />
+</vector>
